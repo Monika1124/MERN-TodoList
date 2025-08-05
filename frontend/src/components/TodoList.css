@@ -1,0 +1,37 @@
+.todo-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-card form {
+  display: flex;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.todo-card form input {
+  flex: 1;
+  padding: 5px;
+}
+
+.todo-card form button {
+  padding: 5px 10px;
+  background-color: #0a87ff;
+  color: white;
+  border: none;
+ border-radius: 2px;
+  cursor: pointer;
+}
+
+.todo-items {
+  margin-top: 10px;
+}

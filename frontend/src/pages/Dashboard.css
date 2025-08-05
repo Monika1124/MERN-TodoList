@@ -1,0 +1,31 @@
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.create-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-form input {
+  flex: 1;
+  padding: 10px;
+}
+
+.create-form button {
+  padding: 10px 20px;
+  background-color: #0a87ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.lists {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
